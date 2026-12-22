@@ -2,11 +2,11 @@
 
 Музей товаров из российских магазинов, у которых уменьшилась упаковка: было, стало, когда замечено и откуда это известно. Сейчас в нём 41 экспонат
 
-[![Реклама. SkyrimVPN, 3 дня бесплатно в Telegram. Попробовать](docs/skyrimvpn-banner.png)](https://t.me/SkyrimVPN_bot?start=pohudelo)
-
 ## [Открыть музей](https://kochurin.github.io/pohudelo/) · [Калькулятор](https://kochurin.github.io/pohudelo/kalkulyator/) · [Прислать находку](https://kochurin.github.io/pohudelo/prislat/)
 
 ![Пример карточки: шоколад «Алёнка», было 100 г, стало 75 г](docs/primer.png)
+
+[![Реклама. SkyrimVPN, 3 дня бесплатно в Telegram. Попробовать](docs/skyrimvpn-banner.png)](https://t.me/SkyrimVPN_bot?start=pohudelo)
 
 ## Что внутри
 
