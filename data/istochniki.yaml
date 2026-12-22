@@ -245,3 +245,31 @@ monoglot:
   url: https://monoglot.ru/2022/10/o-tualetnoj-bumage/
   date: "2022-10"
   checked: "2026-12-22"
+
+78ru:
+  publisher: "78.ru"
+  title: "Шоколад теряет вес: сладость станет меньше из-за неурожая какао-бобов"
+  url: https://78.ru/news/2025-03-04/shokolad-teryaet-ves-sladost-stanet-menshe-izza-neurozhaya-kakaobobov
+  date: "2025-03-04"
+  checked: "2026-12-22"
+
+w_rgd:
+  publisher: "Каталог датированных обёрток chocolader"
+  title: "Коллекция обёрток «Россия — щедрая душа»"
+  url: https://chocolader2.narod.ru/ru/ru_ross/ru_rosnes_rgd.htm
+  date: ""
+  checked: "2026-12-22"
+
+w_ofu:
+  publisher: "Каталог датированных обёрток chocolader"
+  title: "Коллекция обёрток «Бабаевский Оригинальный»"
+  url: https://chocolader2.narod.ru/ru/ru_bab/ru_bab_babofu.htm
+  date: ""
+  checked: "2026-12-22"
+
+pt_prodazhi:
+  publisher: "Продукт Медиа"
+  title: "Продажи шоколада падают второй год подряд"
+  url: https://producttoday.ru/2026/05/05/prodazhi-shokolada-padajut-vtoroj-god-podrjad/
+  date: "2026-05-05"
+  checked: "2026-12-22"

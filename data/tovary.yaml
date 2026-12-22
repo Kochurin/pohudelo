@@ -8,14 +8,14 @@
   category: "Шоколад"
   unit: "g"
   shape: "plitka"
-  confidence: "upakovki"
-  note: "Осенью 2020 года в магазинах одновременно лежали плитки по 100 и 90 г. Производитель в 2026 году объяснил разные веса расширением ассортимента"
+  confidence: "proizvoditel"
+  note: "Осенью 2020 года в магазинах одновременно лежали плитки по 100 и 90 г. В марте 2025 года производитель сообщил 78.ru о переходе с 90 на 75 г, в 2026 году объяснил разные веса расширением ассортимента"
   added: "2026-12-22"
   steps:
     - {amount: 100, sources: [pt_alenka20, w_alenka]}
     - {amount: 90, date: "2020-12", sources: [pt_alenka20, revda]}
     - {amount: 87, date: "2021", sources: [revda]}
-    - {amount: 75, date: "2024-12", sources: [pt_alenka24, w_alenka]}
+    - {amount: 75, date: "2024-12", sources: [pt_alenka24, w_alenka, 78ru]}
 
 - id: babaevskij-plitka
   name: "Шоколад «Бабаевский», плитка"
@@ -24,14 +24,14 @@
   category: "Шоколад"
   unit: "g"
   shape: "plitka"
-  confidence: "smi"
-  note: "Промежуточные веса названы в статье без дат"
+  confidence: "proizvoditel"
+  note: "В марте 2025 года производитель сообщил 78.ru, что плитка станет 75 г вместо 90. Промежуточные веса названы без дат"
   added: "2026-12-22"
   steps:
     - {amount: 100, sources: [pt_bab]}
     - {amount: 90, sources: [pt_bab]}
     - {amount: 80, sources: [pt_bab]}
-    - {amount: 75, date: "2025-05", sources: [pt_bab]}
+    - {amount: 75, date: "2025-05", sources: [pt_bab, 78ru]}
 
 - id: babaevskij-elitnyj-75
   name: "Горький шоколад «Бабаевский Элитный», 75% какао"
@@ -47,6 +47,20 @@
     - {amount: 100, date: "2021-07", sources: [w_elit]}
     - {amount: 90, date: "2023-05", sources: [w_elit]}
 
+- id: babaevskij-originalnyj
+  name: "Тёмный шоколад «Бабаевский Оригинальный»"
+  brand: "Бабаевский"
+  maker: "Объединённые кондитеры"
+  category: "Шоколад"
+  unit: "g"
+  shape: "plitka"
+  confidence: "upakovki"
+  note: "Даты по обёрткам из коллекции: 100 г выпуска сентября 2016 года, 90 г выпуска сентября 2022 года"
+  added: "2026-12-22"
+  steps:
+    - {amount: 100, date: "2016-09", sources: [w_ofu]}
+    - {amount: 90, date: "2022-09", sources: [w_ofu]}
+
 - id: rossiya-shchedraya-dusha
   name: "Шоколад «Россия — щедрая душа» молочный"
   brand: "Россия — щедрая душа"
@@ -54,13 +68,14 @@
   category: "Шоколад"
   unit: "g"
   shape: "plitka"
-  confidence: "smi"
-  note: "Последнее значение относится к плитке «Очень молочный». Шоколад весом 65 г из той же статьи не учитываем: это новинка с другим вкусом"
+  confidence: "upakovki"
+  note: "По датированным обёрткам вкусов с добавками так же менялся вес: 95, 90, 82 г. Последнее значение относится к плитке «Очень молочный». Шоколад весом 65 г из той же статьи не учитываем: это новинка с другим вкусом"
   added: "2026-12-22"
   steps:
-    - {amount: 90, sources: [life]}
+    - {amount: 95, date: "2012-11", sources: [w_rgd]}
+    - {amount: 90, date: "2017-04", sources: [w_rgd, life]}
     - {amount: 85, date: "2019-11", sources: [life]}
-    - {amount: 82, date: "2022-02", sources: [komm22]}
+    - {amount: 82, date: "2022-02", sources: [komm22, w_rgd]}
     - {amount: 75, date: "2026-11", sources: [nemoskva]}
 
 - id: alpen-gold-molochnyj
@@ -71,13 +86,13 @@
   unit: "g"
   shape: "plitka"
   confidence: "upakovki"
-  note: "По датированным обёрткам так же менялись плитки с фундуком: 90, затем 85, затем 80 г"
+  note: "По датированным обёрткам так же менялись плитки с фундуком: 90, затем 85, затем 80 г. «Продукт Медиа» называет и цены по акциям в большинстве магазинов: около 39 ₽ за 90 г в 2022 году и 69–79 ₽ за 80 г в 2026. Это не чек одной сети, поэтому рост за 100 г по ним не считаем"
   added: "2026-12-22"
   steps:
     - {amount: 100, sources: [softmixer]}
     - {amount: 90, date: "2013-06", sources: [softmixer, kp]}
     - {amount: 85, date: "2020-09", sources: [w_ag]}
-    - {amount: 80, date: "2024-02", sources: [w_ag, w_agf]}
+    - {amount: 80, date: "2024-02", sources: [w_ag, w_agf, pt_prodazhi]}
 
 - id: alpen-gold-oreo
   name: "Шоколад Alpen Gold с печеньем Oreo"
