@@ -1,0 +1,41 @@
+name: Прислать находку
+description: Товар стал меньше
+title: "Находка: "
+labels: ["находка"]
+body:
+  - type: markdown
+    attributes:
+      value: "Нужны два снимка одного и того же товара: прежней и новой упаковки. Всё присланное видно всем, закройте фамилии, номера карт и лица"
+  - type: input
+    id: tovar
+    attributes: {label: "Товар и бренд", placeholder: "Шоколад, марка, вкус"}
+    validations: {required: true}
+  - type: input
+    id: ves
+    attributes: {label: "Было и стало", placeholder: "100 г и 90 г"}
+    validations: {required: true}
+  - type: textarea
+    id: foto_bylo
+    attributes: {label: "Снимок «было»", description: "Перетащите сюда фото, на котором читается вес"}
+    validations: {required: true}
+  - type: textarea
+    id: foto_stalo
+    attributes: {label: "Снимок «стало»"}
+    validations: {required: true}
+  - type: input
+    id: gde
+    attributes: {label: "Где и когда увидели", placeholder: "Сеть, город, месяц"}
+    validations: {required: true}
+  - type: input
+    id: shtrihkod
+    attributes: {label: "Штрихкод, если есть"}
+  - type: input
+    id: ceny
+    attributes: {label: "Цены, если есть", placeholder: "было 99,99 ₽ в марте, стало 99,99 ₽ в мае"}
+  - type: checkboxes
+    id: soglasie
+    attributes:
+      label: Согласие
+      options:
+        - label: "Снимки сделаны мной, разрешаю публиковать их по лицензии CC BY 4.0"
+          required: true

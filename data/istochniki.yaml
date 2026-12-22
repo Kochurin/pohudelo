@@ -1,0 +1,247 @@
+# Все источники каталога. Каждая страница открыта и прочитана перед добавлением
+# date: когда опубликовано (пусто, если на странице даты нет); checked: когда читали
+
+pt_alenka20:
+  publisher: "Продукт Медиа"
+  title: "«Аленка» сдалась: вес шоколадок бренда уменьшили"
+  url: https://producttoday.ru/2020/12/14/alenka-sdalas-ves-shokoladok-brenda-umenshili/
+  date: "2020-12-14"
+  checked: "2026-12-22"
+
+pt_alenka24:
+  publisher: "Продукт Медиа"
+  title: "Вес шоколадки «Алёнка» уменьшили до 75 граммов"
+  url: https://producttoday.ru/2024/12/12/ves-shokoladki-aljonka-umenshili-do-75-grammov/
+  date: "2024-12-12"
+  checked: "2026-12-22"
+
+revda:
+  publisher: "Ревда-инфо"
+  title: "Шоколадки похудели. Это шринкфляция! Что? 🙄 — Ревда-инфо.ру"
+  url: https://www.revda-info.ru/2022/02/19/shokoladki-pohudeli-eto-shrinkflyatsiya-chto/
+  date: "2022-02-19"
+  checked: "2026-12-22"
+
+w_alenka:
+  publisher: "Каталог датированных обёрток chocolader"
+  title: "Шоколадник-2 - index."
+  url: https://chocolader2.narod.ru/ru/ru_krokt/ru_krokt_alenka.htm
+  date: ""
+  checked: "2026-12-22"
+
+pt_bab:
+  publisher: "Продукт Медиа"
+  title: "Шоколадки «Бабаевский» стали весить еще меньше"
+  url: https://producttoday.ru/2025/05/19/shokoladki-babaevskij-stali-vesit-eshhe-menshe/
+  date: "2025-05-19"
+  checked: "2026-12-22"
+
+w_elit:
+  publisher: "Каталог датированных обёрток chocolader"
+  title: "Шоколадник-2 - index."
+  url: https://chocolader2.narod.ru/ru/ru_bab/ru_bab_babgork.htm
+  date: ""
+  checked: "2026-12-22"
+
+life:
+  publisher: "Life.ru"
+  title: "Пельмени похудели, а ты нет! Как в \"Пятёрочке\" и \"Дикси\" прописались недовесы"
+  url: https://life.ru/p/1253764
+  date: "2019-11-08"
+  checked: "2026-12-22"
+
+komm22:
+  publisher: "Коммерсантъ"
+  title: "Еда измельчала - Коммерсантъ"
+  url: https://www.kommersant.ru/doc/5219030
+  date: "2022-02"
+  checked: "2026-12-22"
+
+nemoskva:
+  publisher: "NEMOSKVA"
+  title: "Шринкфляция: российские шоколадки похудели до 65 граммов"
+  url: https://nemoskva.net/2026/11/18/shrinkflyaciya-rossijskie-shokoladki-65-g/
+  date: "2026-11-18"
+  checked: "2026-12-22"
+
+softmixer:
+  publisher: "Softmixer (перепечатка Forbes)"
+  title: "Обман зрения - SOFTMIXER"
+  url: https://www.softmixer.com/2013/06/blog-post_2056.html
+  date: "2013-06"
+  checked: "2026-12-22"
+
+w_ag:
+  publisher: "Каталог датированных обёрток chocolader"
+  title: "Шоколадник-2 - index."
+  url: https://chocolader2.narod.ru/ru/ru_pokrmond/ru_mond_alpgold_mol.htm
+  date: ""
+  checked: "2026-12-22"
+
+w_agf:
+  publisher: "Каталог датированных обёрток chocolader"
+  title: "Шоколадник-2 - index."
+  url: https://chocolader2.narod.ru/ru/ru_pokrmond/ru_mond_alpgold_molfund.htm
+  date: ""
+  checked: "2026-12-22"
+
+w_oreo:
+  publisher: "Каталог датированных обёрток chocolader"
+  title: "Шоколадник-2 - index."
+  url: https://chocolader2.narod.ru/ru/ru_pokrmond/ru_mond_alpgold_oreo.htm
+  date: ""
+  checked: "2026-12-22"
+
+w_milka:
+  publisher: "Каталог датированных обёрток chocolader"
+  title: "Шоколадник-2 - index."
+  url: https://chocolader2.narod.ru/ru/ru_pokrmond/ru_mond_milk.htm
+  date: ""
+  checked: "2026-12-22"
+
+w_bubbl:
+  publisher: "Каталог датированных обёрток chocolader"
+  title: "Шоколадник-2 - index."
+  url: https://chocolader2.narod.ru/ru/ru_pokrmond/ru_mond_milkbubl.htm
+  date: ""
+  checked: "2026-12-22"
+
+w_vozd:
+  publisher: "Каталог датированных обёрток chocolader"
+  title: "Шоколадник-2 - index."
+  url: https://chocolader2.narod.ru/ru/ru_pokrmond/ru_mond_vozd.htm
+  date: ""
+  checked: "2026-12-22"
+
+insider:
+  publisher: "The Insider (англ.)"
+  title: "Shrinkflation. Russia’s recent history of food package downsizing — The Insider in English"
+  url: https://theins.press/en/economics/256376
+  date: "2022-10"
+  checked: "2026-12-22"
+
+komm_milka:
+  publisher: "Коммерсантъ"
+  title: "Суд ФРГ признал обманом уменьшение веса шоколада Milka"
+  url: https://www.kommersant.ru/doc/8655723
+  date: ""
+  checked: "2026-12-22"
+
+kp:
+  publisher: "Комсомольская правда"
+  title: "Почему в упаковках молока теперь не литр: как не купить меньше за те же деньги"
+  url: https://www.kp.ru/daily/26439/3310549/
+  date: "2015-09-30"
+  checked: "2026-12-22"
+
+newsru:
+  publisher: "NEWSru"
+  title: "NEWSru.com :: В российских магазинах за шесть последних лет продукты подорожали до 20% за счет секретного даунсайзинга - законного обмана покупателя"
+  url: https://www.newsru.com/russia/23jul2019/downsizing.html
+  date: "2019-07-23"
+  checked: "2026-12-22"
+
+nmol:
+  publisher: "Блог Николая Молчанова"
+  title: "Шринкфляция - меньше за те же деньги"
+  url: https://nmolchanov.ru/page5085464.html
+  date: ""
+  checked: "2026-12-22"
+
+yuga:
+  publisher: "Банки ЮГА.ру (по данным Банки.ру)"
+  title: "Цены в «Пятёрочке», «Магните» и «Ленте» сравнили за год: какие продукты подорожали сильнее всего к концу 2026 года"
+  url: https://bank.yuga.ru/newsfeed/12470/
+  date: "2026-11-22"
+  checked: "2026-12-22"
+
+pt_vm:
+  publisher: "Продукт Медиа"
+  title: "«Веселый молочник» уменьшил бутылки и количество молока в них"
+  url: https://producttoday.ru/2023/03/17/veselyj-molochnik-umenshil-butylki-i-kolichestvo-moloka/
+  date: "2023-03-17"
+  checked: "2026-12-22"
+
+pt_viola:
+  publisher: "Продукт Медиа"
+  title: "Производитель Viola уменьшил вес пачек масла"
+  url: https://producttoday.ru/2023/06/26/proizvoditel-viola-umenshil-ves-pachek-masla/
+  date: "2023-06-26"
+  checked: "2026-12-22"
+
+pt_vkus:
+  publisher: "Продукт Медиа"
+  title: "«Вкуснотеево» провело ребрендинг и уменьшило вес упаковки"
+  url: https://producttoday.ru/2022/06/20/vkusnoteevo-provelo-rebrending-i-umenshilo-ves-upakovki/
+  date: "2022-06-20"
+  checked: "2026-12-22"
+
+fontanka:
+  publisher: "Фонтанка"
+  title: "Как производители пытаются замаскировать рост цен облегчением упаковки - 29 декабря 2024 | ФОНТАНКА.ру"
+  url: https://www.fontanka.ru/2024/12/29/74943596/
+  date: "2024-12-29"
+  checked: "2026-12-22"
+
+ngs:
+  publisher: "НГС"
+  title: "Как производители пытаются замаскировать рост цен облегчением упаковки - 21 декабря 2024 | НГС.ру"
+  url: https://ngs.ru/text/food/2024/12/21/74891966/
+  date: "2024-12-21"
+  checked: "2026-12-22"
+
+sravni:
+  publisher: "Сравни.ру"
+  title: "Худеют не только люди и кошельки: 13 товаров, объём которых стал меньше"
+  url: https://www.sravni.ru/text/hudeyut-ne-tolko-lyudi-i-koshelki-13-tovarov-obyom-kotoryh-stal-menshe/
+  date: "2021-08-20"
+  checked: "2026-12-22"
+
+pt_alex:
+  publisher: "Продукт Медиа"
+  title: "Сгущенное молоко «Алексеевское» уменьшилось в весе на 18,5%"
+  url: https://producttoday.ru/2026/11/29/sgushhennoe-moloko-alekseevskoe-umenshilos-v-vese-na-18-5/
+  date: "2026-11-29"
+  checked: "2026-12-22"
+
+pt_rich:
+  publisher: "Продукт Медиа"
+  title: "Rich уменьшает объем упаковки сока"
+  url: https://producttoday.ru/2023/06/23/rich-umenshaet-obem-upakovki-soka/
+  date: "2023-06-23"
+  checked: "2026-12-22"
+
+ngs24:
+  publisher: "НГС24"
+  title: "Coca-Cola начала продавать в Красноярске напитки в бутылках 0,9 литра (фото) - 21 февраля 2018"
+  url: https://ngs24.ru/text/food/2018/02/21/53561861/
+  date: "2018-02-21"
+  checked: "2026-12-22"
+
+prime:
+  publisher: "ПРАЙМ (РИА Новости)"
+  title: "Производители сокращают вес пакетиков с влажным кормом для кошек - 18.01.2023, ПРАЙМ"
+  url: https://1prime.ru/20230118/839505774.html
+  date: "2023-01-18"
+  checked: "2026-12-22"
+
+bfm:
+  publisher: "BFM.ru"
+  title: "Купить меньше, заплатить столько же: паучи с питанием для кошек Felix стали меньше"
+  url: https://www.bfm.ru/news/517329
+  date: "2023-01"
+  checked: "2026-12-22"
+
+pt_pik:
+  publisher: "Продукт Медиа"
+  title: "Крупный производитель консервов уменьшил вес банок"
+  url: https://producttoday.ru/2023/07/24/krupnyj-proizvoditel-konservov-umenshil-ves-banok/
+  date: "2023-07-24"
+  checked: "2026-12-22"
+
+monoglot:
+  publisher: "Monoglot (блог)"
+  title: "О туалетной бумаге - MONOglot"
+  url: https://monoglot.ru/2022/10/o-tualetnoj-bumage/
+  date: "2022-10"
+  checked: "2026-12-22"

@@ -1,0 +1,570 @@
+# Каталог «Похудело». Правила полей: см. CONTRIBUTING.md
+# amount: вес, объём, длина или штуки; date: когда замечено (ГГГГ или ГГГГ-ММ), пусто для прежней фасовки без даты
+
+- id: alenka-molochnyj
+  name: "Шоколад «Алёнка» молочный"
+  brand: "Алёнка"
+  maker: "Объединённые кондитеры"
+  category: "Шоколад"
+  unit: "g"
+  shape: "plitka"
+  confidence: "upakovki"
+  note: "Осенью 2020 года в магазинах одновременно лежали плитки по 100 и 90 г. Производитель в 2026 году объяснил разные веса расширением ассортимента"
+  added: "2026-12-22"
+  steps:
+    - {amount: 100, sources: [pt_alenka20, w_alenka]}
+    - {amount: 90, date: "2020-12", sources: [pt_alenka20, revda]}
+    - {amount: 87, date: "2021", sources: [revda]}
+    - {amount: 75, date: "2024-12", sources: [pt_alenka24, w_alenka]}
+
+- id: babaevskij-plitka
+  name: "Шоколад «Бабаевский», плитка"
+  brand: "Бабаевский"
+  maker: "Объединённые кондитеры"
+  category: "Шоколад"
+  unit: "g"
+  shape: "plitka"
+  confidence: "smi"
+  note: "Промежуточные веса названы в статье без дат"
+  added: "2026-12-22"
+  steps:
+    - {amount: 100, sources: [pt_bab]}
+    - {amount: 90, sources: [pt_bab]}
+    - {amount: 80, sources: [pt_bab]}
+    - {amount: 75, date: "2025-05", sources: [pt_bab]}
+
+- id: babaevskij-elitnyj-75
+  name: "Горький шоколад «Бабаевский Элитный», 75% какао"
+  brand: "Бабаевский"
+  maker: "Объединённые кондитеры"
+  category: "Шоколад"
+  unit: "g"
+  shape: "plitka"
+  confidence: "upakovki"
+  note: "Даты указаны по обёрткам из коллекции: 100 г выпуска июля 2021 года, 90 г выпуска мая 2023 года"
+  added: "2026-12-22"
+  steps:
+    - {amount: 100, date: "2021-07", sources: [w_elit]}
+    - {amount: 90, date: "2023-05", sources: [w_elit]}
+
+- id: rossiya-shchedraya-dusha
+  name: "Шоколад «Россия — щедрая душа» молочный"
+  brand: "Россия — щедрая душа"
+  maker: "Nestlé"
+  category: "Шоколад"
+  unit: "g"
+  shape: "plitka"
+  confidence: "smi"
+  note: "Последнее значение относится к плитке «Очень молочный». Шоколад весом 65 г из той же статьи не учитываем: это новинка с другим вкусом"
+  added: "2026-12-22"
+  steps:
+    - {amount: 90, sources: [life]}
+    - {amount: 85, date: "2019-11", sources: [life]}
+    - {amount: 82, date: "2022-02", sources: [komm22]}
+    - {amount: 75, date: "2026-11", sources: [nemoskva]}
+
+- id: alpen-gold-molochnyj
+  name: "Шоколад Alpen Gold молочный"
+  brand: "Alpen Gold"
+  maker: "Мон’дэлис Русь"
+  category: "Шоколад"
+  unit: "g"
+  shape: "plitka"
+  confidence: "upakovki"
+  note: "По датированным обёрткам так же менялись плитки с фундуком: 90, затем 85, затем 80 г"
+  added: "2026-12-22"
+  steps:
+    - {amount: 100, sources: [softmixer]}
+    - {amount: 90, date: "2013-06", sources: [softmixer, kp]}
+    - {amount: 85, date: "2020-09", sources: [w_ag]}
+    - {amount: 80, date: "2024-02", sources: [w_ag, w_agf]}
+
+- id: alpen-gold-oreo
+  name: "Шоколад Alpen Gold с печеньем Oreo"
+  brand: "Alpen Gold"
+  maker: "Мон’дэлис Русь"
+  category: "Шоколад"
+  unit: "g"
+  shape: "plitka"
+  confidence: "upakovki"
+  note: "Даты по обёрткам вкусов «ваниль» и «арахисовая паста»"
+  added: "2026-12-22"
+  steps:
+    - {amount: 95, date: "2016-07", sources: [w_oreo]}
+    - {amount: 90, date: "2022-09", sources: [w_oreo]}
+    - {amount: 85, date: "2024-09", sources: [w_oreo]}
+
+- id: milka-molochnyj
+  name: "Шоколад Milka молочный"
+  brand: "Milka"
+  maker: "Мон’дэлис Русь"
+  category: "Шоколад"
+  unit: "g"
+  shape: "plitka"
+  confidence: "upakovki"
+  note: "Плитки с фундуком той же марки по обёрткам: 90, 85, 80 г. The Insider фиксировал переход с 90 на 85 г в октябре 2022 года"
+  added: "2026-12-22"
+  steps:
+    - {amount: 100, date: "2013-09", sources: [w_milka]}
+    - {amount: 90, date: "2016-01", sources: [w_milka, komm_milka]}
+    - {amount: 80, date: "2025-01", sources: [w_milka]}
+
+- id: milka-bubbles
+  name: "Пористый шоколад Milka Bubbles молочный"
+  brand: "Milka"
+  maker: "Мон’дэлис Русь"
+  category: "Шоколад"
+  unit: "g"
+  shape: "plitka"
+  confidence: "upakovki"
+  added: "2026-12-22"
+  steps:
+    - {amount: 80, date: "2013-11", sources: [w_bubbl]}
+    - {amount: 76, date: "2021-03", sources: [w_bubbl]}
+    - {amount: 72, date: "2024-07", sources: [w_bubbl]}
+
+- id: vozdushnyj
+  name: "Пористый шоколад «Воздушный»"
+  brand: "Воздушный"
+  maker: "Мон’дэлис Русь"
+  category: "Шоколад"
+  unit: "g"
+  shape: "plitka"
+  confidence: "upakovki"
+  note: "Так же по обёрткам менялись тёмный и белый «Воздушный»: с 95 до 85 г"
+  added: "2026-12-22"
+  steps:
+    - {amount: 100, sources: [kp]}
+    - {amount: 95, date: "2014-09", sources: [w_vozd, kp]}
+    - {amount: 85, date: "2018-12", sources: [w_vozd]}
+
+- id: nesquik-batonchik
+  name: "Шоколадные батончики Nesquik"
+  brand: "Nesquik"
+  maker: "Nestlé"
+  category: "Шоколад"
+  unit: "g"
+  shape: "plitka"
+  confidence: "proizvoditel"
+  note: "Сеть «Верный» подтвердила, что в январе 2022 года вес некоторых позиций уменьшился на 10 г"
+  added: "2026-12-22"
+  steps:
+    - {amount: 100, sources: [komm22]}
+    - {amount: 90, date: "2022-01", sources: [komm22]}
+
+- id: shokolad-osobyj
+  name: "Шоколад «Особый»"
+  brand: "Особый"
+  category: "Шоколад"
+  unit: "g"
+  shape: "plitka"
+  confidence: "smi"
+  note: "Цены сравнивали в сети «Лента»"
+  added: "2026-12-22"
+  steps:
+    - {amount: 85, date: "2025-12", sources: [yuga]}
+    - {amount: 75, date: "2026-11", sources: [yuga]}
+  price:
+    shop: "«Лента»"
+    before: 129.99
+    before_date: "2025-12"
+    after: 117.99
+    after_date: "2026-11"
+    source: "yuga"
+
+- id: aktivia-pitevaya
+  name: "Питьевой йогурт «Активиа»"
+  brand: "Активиа"
+  maker: "Danone"
+  category: "Молочное и сыр"
+  unit: "g"
+  shape: "butylka"
+  confidence: "smi"
+  added: "2026-12-22"
+  steps:
+    - {amount: 270, sources: [komm22]}
+    - {amount: 260, date: "2022-02", sources: [komm22]}
+
+- id: veselyj-molochnik-moloko
+  name: "Молоко «Весёлый молочник»"
+  brand: "Весёлый молочник"
+  maker: "Вимм-Билль-Данн"
+  category: "Молочное и сыр"
+  unit: "ml"
+  shape: "butylka"
+  confidence: "smi"
+  scope: "Сети X5 («Пятёрочка»)"
+  note: "В других сетях в то же время распродавали остатки по 930 мл"
+  added: "2026-12-22"
+  steps:
+    - {amount: 930, sources: [pt_vm]}
+    - {amount: 803, date: "2023-03", sources: [pt_vm]}
+
+- id: viola-maslo
+  name: "Сливочное масло Viola"
+  brand: "Viola"
+  maker: "Valio / «Велком»"
+  category: "Молочное и сыр"
+  unit: "g"
+  shape: "pachka"
+  confidence: "smi"
+  note: "Производитель ответил, что 150 г выпускается с 2020 года, это отдельный формат, а не даунсайзинг, и он не сделан для одной сети. Есть и пачка 450 г"
+  added: "2026-12-22"
+  steps:
+    - {amount: 180, sources: [pt_viola]}
+    - {amount: 150, date: "2023-06", sources: [pt_viola]}
+
+- id: ekomilk-maslo
+  name: "Масло сливочное «Экомилк» традиционное"
+  brand: "Экомилк"
+  category: "Молочное и сыр"
+  unit: "g"
+  shape: "pachka"
+  confidence: "smi"
+  added: "2026-12-22"
+  steps:
+    - {amount: 180, sources: [nemoskva]}
+    - {amount: 160, date: "2026-11", sources: [nemoskva]}
+
+- id: vkusnoteevo-kefir
+  name: "Кефир «Вкуснотеево»"
+  brand: "Вкуснотеево"
+  maker: "Молвест"
+  category: "Молочное и сыр"
+  unit: "g"
+  shape: "butylka"
+  confidence: "smi"
+  note: "Изменение произошло при ребрендинге"
+  added: "2026-12-22"
+  steps:
+    - {amount: 500, sources: [pt_vkus]}
+    - {amount: 465, date: "2022-02", sources: [pt_vkus]}
+
+- id: vkusnoteevo-tvorog-0
+  name: "Творог «Вкуснотеево» обезжиренный"
+  brand: "Вкуснотеево"
+  maker: "Молвест"
+  category: "Молочное и сыр"
+  unit: "g"
+  shape: "stakan"
+  confidence: "smi"
+  note: "Сравнение по акционному каталогу «Магнита» 2016 года и каталогу «Ашана» 2022 года"
+  added: "2026-12-22"
+  steps:
+    - {amount: 350, date: "2016-07", sources: [insider]}
+    - {amount: 300, date: "2022-10", sources: [insider]}
+
+- id: chudo-pitevoj
+  name: "Питьевой йогурт «Чудо»"
+  brand: "Чудо"
+  maker: "Вимм-Билль-Данн"
+  category: "Молочное и сыр"
+  unit: "g"
+  shape: "butylka"
+  confidence: "smi"
+  note: "У первой фасовки издание называет бутылку поллитровой. Точные даты переходов не названы"
+  added: "2026-12-22"
+  steps:
+    - {amount: 500, sources: [kp, newsru]}
+    - {amount: 420, sources: [kp, newsru]}
+    - {amount: 290, date: "2015-09", sources: [kp, newsru]}
+
+- id: lianozovskoe-moloko
+  name: "Молоко «Лианозовское»"
+  brand: "Лианозовское"
+  maker: "Вимм-Билль-Данн"
+  category: "Молочное и сыр"
+  unit: "ml"
+  shape: "pachka"
+  confidence: "smi"
+  note: "Издания сообщают, что вместо литра стало 950 мл, дату перехода не называют"
+  added: "2026-12-22"
+  steps:
+    - {amount: 1000, sources: [kp, newsru]}
+    - {amount: 950, date: "2015-09", sources: [kp, newsru]}
+
+- id: prostokvashino-smetana
+  name: "Сметана «Простоквашино»"
+  brand: "Простоквашино"
+  maker: "Danone"
+  category: "Молочное и сыр"
+  unit: "g"
+  shape: "stakan"
+  confidence: "smi"
+  added: "2026-12-22"
+  steps:
+    - {amount: 350, date: "2016-02", sources: [insider]}
+    - {amount: 315, date: "2020-02", sources: [insider]}
+    - {amount: 300, date: "2022-10", sources: [insider]}
+
+- id: prostokvashino-tvorog
+  name: "Творог «Простоквашино»"
+  brand: "Простоквашино"
+  maker: "Danone"
+  category: "Молочное и сыр"
+  unit: "g"
+  shape: "pachka"
+  confidence: "smi"
+  note: "Сравнение по фотографиям покупателей"
+  added: "2026-12-22"
+  steps:
+    - {amount: 220, date: "2020-02", sources: [insider]}
+    - {amount: 200, date: "2021-10", sources: [insider]}
+
+- id: toguchinskoe-smetana
+  name: "Сметана «Тогучинское молоко»"
+  brand: "Тогучинское молоко"
+  category: "Молочное и сыр"
+  unit: "g"
+  shape: "stakan"
+  confidence: "smi"
+  note: "На полке при этом встречались и прежние упаковки"
+  added: "2026-12-22"
+  steps:
+    - {amount: 350, sources: [fontanka, ngs]}
+    - {amount: 300, date: "2024-12", sources: [fontanka, ngs]}
+
+- id: korenovka-tvorog
+  name: "Творог «Коровка из Кореновки»"
+  brand: "Коровка из Кореновки"
+  category: "Молочное и сыр"
+  unit: "g"
+  shape: "pachka"
+  confidence: "smi"
+  added: "2026-12-22"
+  steps:
+    - {amount: 400, sources: [sravni]}
+    - {amount: 320, date: "2021-08", sources: [sravni]}
+
+- id: brest-litovsk-syr
+  name: "Сыр сливочный «Брест-Литовск», фасованный"
+  brand: "Брест-Литовск"
+  category: "Молочное и сыр"
+  unit: "g"
+  shape: "korobka"
+  confidence: "smi"
+  scope: "Сеть «Лента»"
+  note: "В «Пятёрочке» в ноябре 2026 года сыр этой марки продавался по 200 г"
+  added: "2026-12-22"
+  steps:
+    - {amount: 200, date: "2025-12", sources: [yuga]}
+    - {amount: 180, date: "2026-11", sources: [yuga]}
+  price:
+    shop: "«Лента»"
+    before: 179.0
+    before_date: "2025-12"
+    after: 189.99
+    after_date: "2026-11"
+    source: "yuga"
+
+- id: alekseevskoe-sgushchenka
+  name: "Сгущённое молоко «Алексеевское», 8,5%"
+  brand: "Алексеевское"
+  category: "Молочное и сыр"
+  unit: "g"
+  shape: "pauch"
+  confidence: "smi"
+  added: "2026-12-22"
+  steps:
+    - {amount: 270, sources: [pt_alex]}
+    - {amount: 220, date: "2026-11", sources: [pt_alex]}
+
+- id: rich-sok
+  name: "Сок Rich"
+  brand: "Rich"
+  maker: "Мултон Партнерс"
+  category: "Напитки"
+  unit: "ml"
+  shape: "korobka"
+  confidence: "smi"
+  note: "Литровую коробку заменяют бутылкой 0,9 л, о чём производитель сам предупреждал на упаковке"
+  added: "2026-12-22"
+  steps:
+    - {amount: 1000, sources: [pt_rich]}
+    - {amount: 900, date: "2023-06", sources: [pt_rich]}
+
+- id: coca-cola-1l
+  name: "Coca-Cola, «литровая» бутылка"
+  brand: "Coca-Cola"
+  maker: "Coca-Cola HBC"
+  category: "Напитки"
+  unit: "ml"
+  shape: "butylka"
+  confidence: "proizvoditel"
+  note: "Компания объявила о бутылке 0,9 л и тогда же сообщила, что литровая не исчезнет. Life.ru в 2019 году и Сравни.ру в 2021 писали, что в крупных сетях продают 0,9 л"
+  added: "2026-12-22"
+  steps:
+    - {amount: 1000, sources: [ngs24]}
+    - {amount: 900, date: "2018-02", sources: [ngs24, sravni]}
+
+- id: lyubimyj-sok
+  name: "Сок «Любимый»"
+  brand: "Любимый"
+  category: "Напитки"
+  unit: "ml"
+  shape: "korobka"
+  confidence: "smi"
+  note: "Издание пишет, что в упаковке уже давно не литр. Дата перехода не названа"
+  added: "2026-12-22"
+  steps:
+    - {amount: 1000, sources: [kp, nmol]}
+    - {amount: 950, date: "2015-09", sources: [kp, nmol]}
+
+- id: fruktovyj-sad-sok
+  name: "Сок «Фруктовый сад»"
+  brand: "Фруктовый сад"
+  category: "Напитки"
+  unit: "ml"
+  shape: "korobka"
+  confidence: "smi"
+  note: "Издание пишет, что в упаковке уже давно не литр. Дата перехода не названа"
+  added: "2026-12-22"
+  steps:
+    - {amount: 1000, sources: [kp, nmol]}
+    - {amount: 950, date: "2015-09", sources: [kp, nmol]}
+
+- id: dary-kubani-sok
+  name: "Сок «Дары Кубани»"
+  brand: "Дары Кубани"
+  category: "Напитки"
+  unit: "ml"
+  shape: "korobka"
+  confidence: "smi"
+  note: "Издание пишет, что в упаковке уже давно не литр. Дата перехода не названа"
+  added: "2026-12-22"
+  steps:
+    - {amount: 1000, sources: [kp, nmol]}
+    - {amount: 950, date: "2015-09", sources: [kp, nmol]}
+
+- id: tonus-sok
+  name: "Сок «Тонус»"
+  brand: "Тонус"
+  category: "Напитки"
+  unit: "ml"
+  shape: "korobka"
+  confidence: "smi"
+  note: "Дата перехода не названа"
+  added: "2026-12-22"
+  steps:
+    - {amount: 1000, sources: [kp, nmol]}
+    - {amount: 900, date: "2015-09", sources: [kp, nmol]}
+
+- id: felix-pauch
+  name: "Влажный корм Felix, пауч"
+  brand: "Felix"
+  maker: "Nestlé Purina"
+  category: "Корм для животных"
+  unit: "g"
+  shape: "pauch"
+  confidence: "proizvoditel"
+  note: "Nestlé подтвердила изменение и объяснила его размером оптимальной порции"
+  added: "2026-12-22"
+  steps:
+    - {amount: 85, sources: [prime, bfm]}
+    - {amount: 75, date: "2022", sources: [prime, bfm]}
+
+- id: whiskas-pauch
+  name: "Влажный корм Whiskas, пауч"
+  brand: "Whiskas"
+  maker: "Mars Petcare"
+  category: "Корм для животных"
+  unit: "g"
+  shape: "pauch"
+  confidence: "proizvoditel"
+  note: "Mars подтвердил изменение и сообщил, что отпускные цены снижены пропорционально"
+  added: "2026-12-22"
+  steps:
+    - {amount: 85, sources: [prime, bfm]}
+    - {amount: 75, date: "2021", sources: [prime, bfm]}
+
+- id: nestle-rastvorimyj-kofe
+  name: "Растворимый кофе Nestlé"
+  brand: "Nestlé"
+  maker: "Nestlé"
+  category: "Бакалея и консервы"
+  unit: "g"
+  shape: "banka"
+  confidence: "smi"
+  note: "Источник издания в розничной сети не назвал конкретную марку кофе"
+  added: "2026-12-22"
+  steps:
+    - {amount: 95, sources: [komm22]}
+    - {amount: 85, date: "2022-02", sources: [komm22]}
+
+- id: pikanta-baklazhany
+  name: "Баклажаны «по-домашнему» «Пиканта»"
+  brand: "Пиканта"
+  category: "Бакалея и консервы"
+  unit: "g"
+  shape: "banka"
+  confidence: "upakovki"
+  note: "Сравнили банки 2021 и 2022 годов выпуска"
+  added: "2026-12-22"
+  steps:
+    - {amount: 520, date: "2021", sources: [pt_pik]}
+    - {amount: 450, date: "2022", sources: [pt_pik]}
+
+- id: maheev-olivkovyj
+  name: "Майонез «Махеевъ» Оливковый"
+  brand: "Махеевъ"
+  category: "Бакалея и консервы"
+  unit: "g"
+  shape: "pauch"
+  confidence: "smi"
+  added: "2026-12-22"
+  steps:
+    - {amount: 400, date: "2014", sources: [sravni]}
+    - {amount: 380, date: "2021", sources: [sravni]}
+
+- id: selyanochka-majonez
+  name: "Майонез «Селяночка», ведёрко"
+  brand: "Селяночка"
+  category: "Бакалея и консервы"
+  unit: "g"
+  shape: "banka"
+  confidence: "smi"
+  added: "2026-12-22"
+  steps:
+    - {amount: 900, date: "2013", sources: [sravni]}
+    - {amount: 800, date: "2021", sources: [sravni]}
+
+- id: znatnoe-maslo
+  name: "Подсолнечное масло «Знатное»"
+  brand: "Знатное"
+  category: "Бакалея и консервы"
+  unit: "ml"
+  shape: "butylka"
+  confidence: "smi"
+  added: "2026-12-22"
+  steps:
+    - {amount: 900, sources: [sravni]}
+    - {amount: 820, date: "2021-08", sources: [sravni]}
+
+- id: zewa-deluxe
+  name: "Туалетная бумага Zewa Deluxe, длина рулона"
+  brand: "Zewa"
+  maker: "Essity"
+  category: "Дом и гигиена"
+  unit: "m"
+  shape: "rulon"
+  confidence: "smi"
+  note: "Автор блога называет длины за 10 лет без точных дат"
+  added: "2026-12-22"
+  steps:
+    - {amount: 20.7, sources: [monoglot]}
+    - {amount: 18.5, sources: [monoglot]}
+    - {amount: 18, sources: [monoglot]}
+    - {amount: 17, date: "2022-10", sources: [monoglot]}
+
+- id: pemolux
+  name: "Чистящий порошок «Пемолюкс»"
+  brand: "Пемолюкс"
+  category: "Дом и гигиена"
+  unit: "g"
+  shape: "banka"
+  confidence: "smi"
+  note: "Изменение совпало с уходом от железной банки"
+  added: "2026-12-22"
+  steps:
+    - {amount: 500, sources: [kp]}
+    - {amount: 480, date: "2015-09", sources: [kp]}

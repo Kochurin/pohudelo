@@ -1,0 +1,6 @@
+# Настройки сайта
+url: https://kochurin.github.io/pohudelo/
+repo: https://github.com/Kochurin/pohudelo
+# false собирает версию без рекламы (для площадок, где она запрещена)
+reklama: true
+reklama_url: https://t.me/SkyrimVPN_bot?start=pohudelo

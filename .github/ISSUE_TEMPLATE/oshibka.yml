@@ -1,0 +1,12 @@
+name: Сообщить об ошибке
+description: Неверный вес, дата, источник или объяснение производителя
+title: "Ошибка: "
+labels: ["ошибка"]
+body:
+  - type: input
+    id: page
+    attributes: {label: "Адрес страницы"}
+  - type: textarea
+    id: chto
+    attributes: {label: "Что неверно и как правильно", description: "Приложите ссылку или снимок"}
+    validations: {required: true}

@@ -1,0 +1,6 @@
+dist/
+zapusk/
+__pycache__/
+graphify-out/
+.env
+.claude/

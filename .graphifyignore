@@ -1,0 +1,5 @@
+dist/
+zapusk/
+__pycache__/
+*.png
+graphify-out/
